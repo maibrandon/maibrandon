@@ -1,6 +1,6 @@
 ### Hey, I’m Brandon! 👋
 
-I’m currently in my last year of computer science at Toronto Metropolitan University — eager for one last Winter internship in NYC!
+I’m currently in my last year of computer science at Toronto Metropolitan University — eager for one last Winter internship!
 
 I recently spent eight months at Shopify on the Retail Payments Features 🛍️ team, where I owned and led the Tap to Pay settings redesign for Shopify POS and built agentic workflows and AI-powered solutions. Previously, I interned at theScore on the Sportsbook Features team working on livestreaming ESPN :)
 
